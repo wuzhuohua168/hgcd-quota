@@ -5,14 +5,14 @@
       "additional_note": "周额度用完后自动接管",
       "additional_remaining_pct": 97,
       "additional_used_pct": 3,
+      "key": "hg",
+      "name": "HG",
       "plan": "免费档",
       "reset_at": "2026-12-24T16:31:00+08:00",
       "reset_text": "12/24 周四 16:31 重置",
-      "weekly_remaining_pct": 65,
-      "weekly_used_pct": 35,
-      "key": "hg",
-      "name": "HG",
-      "status": "ok"
+      "status": "ok",
+      "weekly_remaining_pct": 52,
+      "weekly_used_pct": 48
     },
     {
       "additional_left": "30B tokens",
@@ -54,5 +54,5 @@
       "weekly_used_pct": 35
     }
   ],
-  "updated_at": "2026-12-18T21:47:21+08:00"
+  "updated_at": "2026-12-19T09:20:56+08:00"
 }
