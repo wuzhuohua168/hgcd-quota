@@ -23,8 +23,8 @@
       "reset_at": "2026-12-26T07:58:00+08:00",
       "reset_text": "12/26 周六 07:58 重置",
       "status": "ok",
-      "weekly_remaining_pct": 83,
-      "weekly_used_pct": 17
+      "weekly_remaining_pct": 81,
+      "weekly_used_pct": 19
     },
     {
       "additional_left": "约 30B",
@@ -36,8 +36,8 @@
       "reset_at": "2026-12-26T20:45:00+08:00",
       "reset_text": "12/26 周六 20:45 重置",
       "status": "ok",
-      "weekly_remaining_pct": 85,
-      "weekly_used_pct": 15
+      "weekly_remaining_pct": 82,
+      "weekly_used_pct": 18
     },
     {
       "additional_note": "无额外池",
@@ -46,9 +46,9 @@
       "reset_at": "2026-12-25T22:19:00+08:00",
       "reset_text": "12/25 周五 22:19 重置",
       "status": "ok",
-      "weekly_remaining_pct": 80,
-      "weekly_used_pct": 20
+      "weekly_remaining_pct": 78,
+      "weekly_used_pct": 22
     }
   ],
-  "updated_at": "2026-12-21T12:23:22+08:00"
+  "updated_at": "2026-12-21T21:48:05+08:00"
 }
