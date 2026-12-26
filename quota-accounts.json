@@ -10,8 +10,8 @@
       "reset_at": "2026-12-31T16:31:00+08:00",
       "reset_text": "12/31 周四 16:31 重置",
       "status": "ok",
-      "weekly_remaining_pct": 45,
-      "weekly_used_pct": 55
+      "weekly_remaining_pct": 36,
+      "weekly_used_pct": 64
     },
     {
       "additional_left": "约 30B",
@@ -20,11 +20,11 @@
       "additional_used_pct": 1,
       "key": "exec",
       "name": "执行长",
-      "reset_at": "2026-12-26T07:58:00+08:00",
-      "reset_text": "12/26 周六 07:58 重置（已过期待报）",
+      "reset_at": "2027-01-02T07:58:00+08:00",
+      "reset_text": "1/2 周六 07:58 重置",
       "status": "ok",
-      "weekly_remaining_pct": 60,
-      "weekly_used_pct": 40
+      "weekly_remaining_pct": 97,
+      "weekly_used_pct": 3
     },
     {
       "additional_left": "约 30B",
@@ -34,10 +34,10 @@
       "key": "ecommerce",
       "name": "电商部长",
       "reset_at": "2026-12-26T20:45:00+08:00",
-      "reset_text": "12/26 周六 20:45 重置",
+      "reset_text": "12/26 周六 20:45 重置（已过期待报）",
       "status": "ok",
-      "weekly_remaining_pct": 30,
-      "weekly_used_pct": 70
+      "weekly_remaining_pct": 7,
+      "weekly_used_pct": 93
     },
     {
       "additional_note": "无额外池",
@@ -46,9 +46,9 @@
       "reset_at": "2027-01-01T22:19:00+08:00",
       "reset_text": "1/1 周五 22:19 重置",
       "status": "ok",
-      "weekly_remaining_pct": 97,
-      "weekly_used_pct": 3
+      "weekly_remaining_pct": 96,
+      "weekly_used_pct": 4
     }
   ],
-  "updated_at": "2026-12-26T12:22:18+08:00"
+  "updated_at": "2026-12-26T21:48:51+08:00"
 }
