@@ -10,8 +10,8 @@
       "reset_at": "2026-12-31T16:31:00+08:00",
       "reset_text": "12/31 周四 16:31 重置",
       "status": "ok",
-      "weekly_remaining_pct": 36,
-      "weekly_used_pct": 64
+      "weekly_remaining_pct": 22,
+      "weekly_used_pct": 78
     },
     {
       "additional_left": "约 30B",
@@ -46,9 +46,9 @@
       "reset_at": "2027-01-01T22:19:00+08:00",
       "reset_text": "1/1 周五 22:19 重置",
       "status": "ok",
-      "weekly_remaining_pct": 96,
-      "weekly_used_pct": 4
+      "weekly_remaining_pct": 94,
+      "weekly_used_pct": 6
     }
   ],
-  "updated_at": "2026-12-26T21:48:51+08:00"
+  "updated_at": "2026-12-27T09:23:45+08:00"
 }
