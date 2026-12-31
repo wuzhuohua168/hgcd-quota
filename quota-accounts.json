@@ -36,8 +36,8 @@
       "reset_at": "2027-01-02T20:45:00+08:00",
       "reset_text": "1/2 周六 20:45 重置",
       "status": "ok",
-      "weekly_remaining_pct": 49,
-      "weekly_used_pct": 51
+      "weekly_remaining_pct": 38,
+      "weekly_used_pct": 62
     },
     {
       "additional_note": "无额外池",
@@ -50,5 +50,5 @@
       "weekly_used_pct": 23
     }
   ],
-  "updated_at": "2026-12-30T21:49:10+08:00"
+  "updated_at": "2026-12-31T12:21:47+08:00"
 }
