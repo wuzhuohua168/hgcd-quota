@@ -7,11 +7,11 @@
       "additional_used_pct": 3,
       "key": "ceo",
       "name": "CEO",
-      "reset_at": "2026-12-31T16:31:00+08:00",
-      "reset_text": "12/31 周四 16:31 重置",
+      "reset_at": "2027-01-07T16:32:00+08:00",
+      "reset_text": "1/7 周四 16:32 重置",
       "status": "ok",
-      "weekly_remaining_pct": 0,
-      "weekly_used_pct": 100
+      "weekly_remaining_pct": 97,
+      "weekly_used_pct": 3
     },
     {
       "additional_left": "约 30B",
@@ -23,8 +23,8 @@
       "reset_at": "2027-01-02T07:58:00+08:00",
       "reset_text": "1/2 周六 07:58 重置",
       "status": "ok",
-      "weekly_remaining_pct": 78,
-      "weekly_used_pct": 22
+      "weekly_remaining_pct": 74,
+      "weekly_used_pct": 26
     },
     {
       "additional_left": "约 30B",
@@ -46,9 +46,9 @@
       "reset_at": "2027-01-01T22:19:00+08:00",
       "reset_text": "1/1 周五 22:19 重置",
       "status": "ok",
-      "weekly_remaining_pct": 77,
-      "weekly_used_pct": 23
+      "weekly_remaining_pct": 74,
+      "weekly_used_pct": 26
     }
   ],
-  "updated_at": "2026-12-31T12:21:47+08:00"
+  "updated_at": "2026-12-31T21:49:03+08:00"
 }
