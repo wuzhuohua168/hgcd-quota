@@ -10,8 +10,8 @@
       "reset_at": "2027-01-07T16:32:00+08:00",
       "reset_text": "1/7 周四 16:32 重置",
       "status": "ok",
-      "weekly_remaining_pct": 88,
-      "weekly_used_pct": 12
+      "weekly_remaining_pct": 84,
+      "weekly_used_pct": 16
     },
     {
       "additional_left": "约 30B",
@@ -23,8 +23,8 @@
       "reset_at": "2027-01-02T07:58:00+08:00",
       "reset_text": "1/2 周六 07:58 重置",
       "status": "ok",
-      "weekly_remaining_pct": 74,
-      "weekly_used_pct": 26
+      "weekly_remaining_pct": 70,
+      "weekly_used_pct": 30
     },
     {
       "additional_left": "约 30B",
@@ -36,8 +36,8 @@
       "reset_at": "2027-01-02T20:45:00+08:00",
       "reset_text": "1/2 周六 20:45 重置",
       "status": "ok",
-      "weekly_remaining_pct": 38,
-      "weekly_used_pct": 62
+      "weekly_remaining_pct": 24,
+      "weekly_used_pct": 76
     },
     {
       "additional_note": "无额外池",
@@ -46,9 +46,9 @@
       "reset_at": "2027-01-01T22:19:00+08:00",
       "reset_text": "1/1 周五 22:19 重置",
       "status": "ok",
-      "weekly_remaining_pct": 73,
-      "weekly_used_pct": 27
+      "weekly_remaining_pct": 71,
+      "weekly_used_pct": 29
     }
   ],
-  "updated_at": "2027-01-01T12:22:27+08:00"
+  "updated_at": "2027-01-01T21:48:27+08:00"
 }
