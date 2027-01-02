@@ -10,8 +10,8 @@
       "reset_at": "2027-01-07T16:32:00+08:00",
       "reset_text": "1/7 周四 16:32 重置",
       "status": "ok",
-      "weekly_remaining_pct": 84,
-      "weekly_used_pct": 16
+      "weekly_remaining_pct": 78,
+      "weekly_used_pct": 22
     },
     {
       "additional_left": "约 30B",
@@ -21,7 +21,7 @@
       "key": "exec",
       "name": "执行长",
       "reset_at": "2027-01-02T07:58:00+08:00",
-      "reset_text": "1/2 周六 07:58 重置",
+      "reset_text": "1/2 周六 07:58 重置（已过期待报）",
       "status": "ok",
       "weekly_remaining_pct": 70,
       "weekly_used_pct": 30
@@ -44,11 +44,11 @@
       "key": "planning",
       "name": "企划部长",
       "reset_at": "2027-01-01T22:19:00+08:00",
-      "reset_text": "1/1 周五 22:19 重置",
+      "reset_text": "1/1 周五 22:19 重置（已过期待报）",
       "status": "ok",
       "weekly_remaining_pct": 71,
       "weekly_used_pct": 29
     }
   ],
-  "updated_at": "2027-01-01T21:48:27+08:00"
+  "updated_at": "2027-01-02T09:23:01+08:00"
 }
